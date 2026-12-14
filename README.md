@@ -13,7 +13,7 @@ Supabase를 백엔드로 연결해 웹 대시보드에서 실시간 모니터링
 | ESP8266 제어 소스 (SSID/Password: `403CLASS`) | [`firmware/digital_clock/digital_clock.ino`](firmware/digital_clock/digital_clock.ino) |
 | 제어 대시보드 웹사이트 (사용 설명서 포함) | **https://terranfrontyard-cloud.github.io/digital-thermo-clock/** · 소스 [`dashboard/`](dashboard/) |
 | Supabase 데이터베이스 설정 | [`supabase/schema.sql`](supabase/schema.sql) |
-| 기능 설명 동영상 (YouTube) | YOUTUBE_LINK |
+| 기능 설명 동영상 (YouTube) | _영상 업로드 후 추가_ |
 
 ## 주요 기능
 
