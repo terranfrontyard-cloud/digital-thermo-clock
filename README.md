@@ -3,13 +3,17 @@
 NodeMCU(ESP8266)로 현재 시각과 온습도를 LCD에 표시하고, 온도가 30°C 이상이면 1분마다 부저로 알리는 디지털 시계입니다.
 Supabase를 백엔드로 연결해 웹 대시보드에서 실시간 모니터링과 원격 제어를 할 수 있습니다.
 
+- **과목**: C언어활용 (08D10130_B2) · 15주차 기말 프로젝트 (디지털 시계)
+- **제출자**: 202108036 박관호
+- **웹 대시보드 바로 열기**: https://terranfrontyard-cloud.github.io/digital-thermo-clock/
+
 | 제출물 | 위치 |
 |---|---|
 | 디지털 시계 보고서 (MS Word) | [`report/디지털시계_보고서.docx`](report/) |
 | ESP8266 제어 소스 (SSID/Password: `403CLASS`) | [`firmware/digital_clock/digital_clock.ino`](firmware/digital_clock/digital_clock.ino) |
 | 제어 대시보드 웹사이트 (사용 설명서 포함) | **https://terranfrontyard-cloud.github.io/digital-thermo-clock/** · 소스 [`dashboard/`](dashboard/) |
 | Supabase 데이터베이스 설정 | [`supabase/schema.sql`](supabase/schema.sql) |
-| 기능 설명 동영상 (YouTube) | _링크 추가 예정_ |
+| 기능 설명 동영상 (YouTube) | YOUTUBE_LINK |
 
 ## 주요 기능
 
@@ -43,6 +47,9 @@ Supabase를 백엔드로 연결해 웹 대시보드에서 실시간 모니터링
 
 ## 설치 방법
 
+> 이 저장소의 코드에는 Supabase 프로젝트 주소와 publishable 키가 이미 들어 있습니다.
+> 아래 1번과 각 단계의 "키 넣기"는 새 Supabase 프로젝트로 옮길 때만 필요합니다.
+
 ### 1. Supabase
 1. [supabase.com](https://supabase.com)에서 새 프로젝트를 만듭니다.
 2. **SQL Editor**에 [`supabase/schema.sql`](supabase/schema.sql) 전체를 붙여 넣고 **Run**을 누릅니다.
@@ -60,8 +67,7 @@ Supabase를 백엔드로 연결해 웹 대시보드에서 실시간 모니터링
 
 ### 3. 웹 대시보드
 1. [`dashboard/config.js`](dashboard/config.js)에 같은 `SUPABASE_URL`, `SUPABASE_KEY`를 넣습니다.
-2. `dashboard/index.html`을 열거나 GitHub Pages로 배포합니다.
-   (이 저장소의 `.github/workflows/pages.yml`이 `dashboard/` 폴더를 Pages로 배포합니다. Settings → Pages → Source를 **GitHub Actions**로 설정하세요.)
+2. `dashboard/` 폴더가 바뀌어 `main`에 올라가면 `.github/workflows/pages.yml`이 GitHub Pages로 자동 배포합니다.
 3. Supabase 값을 넣지 않으면 가상 데이터로 동작하는 **데모 모드**로 열립니다. 주소 끝에 `?demo`를 붙여도 데모 모드가 됩니다.
 
 ## 사용 방법
