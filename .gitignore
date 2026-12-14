@@ -1,0 +1,8 @@
+# Word 임시 파일
+~$*.docx
+# 빌드 결과물
+build/
+*.bin
+# OS
+.DS_Store
+Thumbs.db
