@@ -6,7 +6,7 @@
 //  값을 넣지 않으면 가상 데이터로 동작하는 '데모 모드'로 열립니다.
 // =====================================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://YOUR-PROJECT-ID.supabase.co",
-  SUPABASE_KEY: "YOUR-ANON-OR-PUBLISHABLE-KEY",
+  SUPABASE_URL: "https://tbcspglkeucnpprwktiq.supabase.co",
+  SUPABASE_KEY: "sb_publishable_GaUlcqr2sB99gLN4rVqstg_vddPoP26",
   DEVICE_ID: "clock-01", // NodeMCU 코드의 DEVICE_ID 와 같아야 합니다
 };

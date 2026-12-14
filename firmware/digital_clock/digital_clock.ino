@@ -34,8 +34,8 @@ const char* WIFI_SSID = "403CLASS";
 const char* WIFI_PASS = "403CLASS";
 
 // Supabase 프로젝트 > Project Settings > API 에서 복사
-const char* SUPABASE_URL = "https://YOUR-PROJECT-ID.supabase.co";
-const char* SUPABASE_KEY = "YOUR-ANON-OR-PUBLISHABLE-KEY";
+const char* SUPABASE_URL = "https://tbcspglkeucnpprwktiq.supabase.co";
+const char* SUPABASE_KEY = "sb_publishable_GaUlcqr2sB99gLN4rVqstg_vddPoP26";
 const char* DEVICE_ID    = "clock-01";   // 웹 대시보드 config.js 와 같아야 함
 
 #define WIFI_TX_POWER    10.0   // dBm. 재부팅이 반복되면 낮추고, 연결이 약하면 올리기
